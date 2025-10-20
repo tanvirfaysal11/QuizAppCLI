@@ -1,0 +1,506 @@
+{
+    "HTML": [
+        {
+            "id": 1,
+            "question": "Which of the following are valid HTML elements?",
+            "options": [
+                "<div>",
+                "<main>",
+                "<foo>",
+                "<section>",
+                "<header>"
+            ],
+            "answer": [
+                "<div>",
+                "<main>",
+                "<section>",
+                "<header>"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "What does HTML stand for?",
+            "options": [
+                "HyperText Markup Language",
+                "Hyperlink and Text Markup Language",
+                "Home Tool Markup Language",
+                "Hyper Transfer Markup Language"
+            ],
+            "answer": [
+                "HyperText Markup Language"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "Which tags are used to define table content?",
+            "options": [
+                "<table>",
+                "<tr>",
+                "<td>",
+                "<div>",
+                "<thead>"
+            ],
+            "answer": [
+                "<table>",
+                "<tr>",
+                "<td>",
+                "<thead>"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "Which HTML element is used for hyperlinks?",
+            "options": [
+                "<a>",
+                "<link>",
+                "<href>",
+                "<nav>"
+            ],
+            "answer": [
+                "<a>"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "Which elements are used for semantic layout?",
+            "options": [
+                "<article>",
+                "<section>",
+                "<header>",
+                "<bold>"
+            ],
+            "answer": [
+                "<article>",
+                "<section>",
+                "<header>"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "Which attribute provides alternative text for images?",
+            "options": [
+                "alt",
+                "title",
+                "src",
+                "aria-label"
+            ],
+            "answer": [
+                "alt"
+            ]
+        },
+        {
+            "id": 7,
+            "question": "Which tags are used to create lists?",
+            "options": [
+                "<ul>",
+                "<ol>",
+                "<li>",
+                "<list>"
+            ],
+            "answer": [
+                "<ul>",
+                "<ol>",
+                "<li>"
+            ]
+        },
+        {
+            "id": 8,
+            "question": "Which tags define a form in HTML?",
+            "options": [
+                "<form>",
+                "<input>",
+                "<button>",
+                "<span>"
+            ],
+            "answer": [
+                "<form>",
+                "<input>",
+                "<button>"
+            ]
+        }
+    ],
+    "CSS": [
+        {
+            "id": 1,
+            "question": "Which of the following are valid CSS units?",
+            "options": [
+                "px",
+                "em",
+                "rem",
+                "%",
+                "pt"
+            ],
+            "answer": [
+                "px",
+                "em",
+                "rem",
+                "%"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "Which properties can set text color?",
+            "options": [
+                "color",
+                "text-color",
+                "font-color",
+                "foreground"
+            ],
+            "answer": [
+                "color"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "Which properties are used for spacing?",
+            "options": [
+                "margin",
+                "padding",
+                "gap",
+                "border-spacing"
+            ],
+            "answer": [
+                "margin",
+                "padding",
+                "gap"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "Which properties can change background appearance?",
+            "options": [
+                "background-color",
+                "background-image",
+                "background-size",
+                "color"
+            ],
+            "answer": [
+                "background-color",
+                "background-image",
+                "background-size"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "Which properties are used for positioning?",
+            "options": [
+                "position",
+                "top",
+                "left",
+                "right",
+                "float"
+            ],
+            "answer": [
+                "position",
+                "top",
+                "left",
+                "right"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "Which display values are valid?",
+            "options": [
+                "block",
+                "inline",
+                "flex",
+                "grid",
+                "hidden"
+            ],
+            "answer": [
+                "block",
+                "inline",
+                "flex",
+                "grid"
+            ]
+        },
+        {
+            "id": 7,
+            "question": "Which properties can change font style?",
+            "options": [
+                "font-family",
+                "font-size",
+                "font-weight",
+                "font-color"
+            ],
+            "answer": [
+                "font-family",
+                "font-size",
+                "font-weight"
+            ]
+        }
+    ],
+    "JavaScript": [
+        {
+            "id": 1,
+            "question": "Which keywords can declare a variable?",
+            "options": [
+                "var",
+                "let",
+                "const",
+                "define"
+            ],
+            "answer": [
+                "var",
+                "let",
+                "const"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "Which methods can display output?",
+            "options": [
+                "console.log()",
+                "alert()",
+                "document.write()",
+                "print()"
+            ],
+            "answer": [
+                "console.log()",
+                "alert()",
+                "document.write()"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "Which data types exist in JavaScript?",
+            "options": [
+                "string",
+                "number",
+                "boolean",
+                "object",
+                "function"
+            ],
+            "answer": [
+                "string",
+                "number",
+                "boolean",
+                "object",
+                "function"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "Which operators are used for comparison?",
+            "options": [
+                "==",
+                "===",
+                "!=",
+                "!==",
+                "="
+            ],
+            "answer": [
+                "==",
+                "===",
+                "!=",
+                "!=="
+            ]
+        },
+        {
+            "id": 5,
+            "question": "Which array methods modify the original array?",
+            "options": [
+                "push()",
+                "pop()",
+                "map()",
+                "filter()",
+                "splice()"
+            ],
+            "answer": [
+                "push()",
+                "pop()",
+                "splice()"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "Which functions convert JSON?",
+            "options": [
+                "JSON.parse()",
+                "JSON.stringify()",
+                "JSON.toObject()",
+                "JSON.encode()"
+            ],
+            "answer": [
+                "JSON.parse()",
+                "JSON.stringify()"
+            ]
+        },
+        {
+            "id": 7,
+            "question": "Which statements are used for error handling?",
+            "options": [
+                "try",
+                "catch",
+                "finally",
+                "throw",
+                "break"
+            ],
+            "answer": [
+                "try",
+                "catch",
+                "finally",
+                "throw"
+            ]
+        }
+    ],
+    "React": [
+        {
+            "id": 1,
+            "question": "Which hooks manage state?",
+            "options": [
+                "useState",
+                "useReducer",
+                "useEffect",
+                "useMemo"
+            ],
+            "answer": [
+                "useState",
+                "useReducer"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "Which hooks perform side effects?",
+            "options": [
+                "useEffect",
+                "useLayoutEffect",
+                "useMemo"
+            ],
+            "answer": [
+                "useEffect",
+                "useLayoutEffect"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "Which hooks improve performance?",
+            "options": [
+                "useMemo",
+                "useCallback",
+                "useEffect"
+            ],
+            "answer": [
+                "useMemo",
+                "useCallback"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "Which hooks help with context and refs?",
+            "options": [
+                "useContext",
+                "useRef",
+                "useId",
+                "useLayoutEffect"
+            ],
+            "answer": [
+                "useContext",
+                "useRef"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "Which methods can render components?",
+            "options": [
+                "ReactDOM.render()",
+                "createRoot()",
+                "hydrateRoot()",
+                "renderComponent()"
+            ],
+            "answer": [
+                "ReactDOM.render()",
+                "createRoot()",
+                "hydrateRoot()"
+            ]
+        }
+    ],
+    "React Native": [
+        {
+            "id": 1,
+            "question": "Which components handle touch events?",
+            "options": [
+                "<TouchableOpacity>",
+                "<Pressable>",
+                "<Button>",
+                "<View>"
+            ],
+            "answer": [
+                "<TouchableOpacity>",
+                "<Pressable>",
+                "<Button>"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "Which components can scroll content?",
+            "options": [
+                "<ScrollView>",
+                "<FlatList>",
+                "<ListView>",
+                "<SectionList>"
+            ],
+            "answer": [
+                "<ScrollView>",
+                "<FlatList>",
+                "<SectionList>"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "Which components show text?",
+            "options": [
+                "<Text>",
+                "<Label>",
+                "<Paragraph>"
+            ],
+            "answer": [
+                "<Text>"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "Which components are used for layout?",
+            "options": [
+                "<View>",
+                "<SafeAreaView>",
+                "<ScrollView>",
+                "<Container>"
+            ],
+            "answer": [
+                "<View>",
+                "<SafeAreaView>",
+                "<ScrollView>"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "Which properties help with flexBox layout?",
+            "options": [
+                "flex",
+                "justifyContent",
+                "alignItems",
+                "flexDirection"
+            ],
+            "answer": [
+                "flex",
+                "justifyContent",
+                "alignItems",
+                "flexDirection"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "Which methods reload or refresh the app?",
+            "options": [
+                "shake device",
+                "Reload",
+                "npx react-native start"
+            ],
+            "answer": [
+                "shake device",
+                "Reload"
+            ]
+        }
+    ]
+}
