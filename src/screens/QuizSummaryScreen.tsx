@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, FlatList, TouchableOpacity } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from 'react-native-vector-icons/Ionicons';
 
 export default function QuizSummaryScreen({ route, navigation }: any) {
     const { summary, score, total } = route.params;
@@ -92,5 +92,4 @@ const styles = StyleSheet.create({
     progressFill: { height: '100%', backgroundColor: '#007bff' },
     percent: { fontSize: 16, textAlign: 'center', color: '#007bff', marginBottom: 15 },
     progressBar: { width: '100%', height: 12, backgroundColor: '#e9ecef', borderRadius: 8, overflow: 'hidden', marginBottom: 20 },
-
 });
