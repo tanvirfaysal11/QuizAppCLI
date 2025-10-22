@@ -17,7 +17,7 @@ export default function CourseListScreen() {
 
     const checkNetwork = async () => {
         try {
-            const connected = await NetworkStatus.isOnline();
+            const connected = await NetworkStatus.isConnected();
             setIsOnline(connected);
         } catch (error) {
             console.error(error);
